@@ -1,49 +1,34 @@
-<!-- Paste your GitSkins banner image link here -->
+<!-- 1. Hero Banner -->
 <p align="center">
-  <img src="PASTE_YOUR_GITSKINS_BANNER_URL_HERE" alt="PlayerOneRazor GitSkins Banner" width="100%" />
+  <img src="PASTE_GITSKINS_HERO_BANNER_URL" alt="Anshul Chauhan (@PlayerOneRazor)" width="100%" />
 </p>
 
-<br/>
-
-<h1 align="center">Anshul Chauhan</h1>
+## The city I built this year
 
 <p align="center">
-  <b>B.Tech CSIT Student & Aspiring Open-Source Developer</b>
-</p>
-
-<p align="center">
-  AWS Certified Cloud Practitioner · Grinding C++ & DSA · Hardware & 3D CAD
+  <img src="PASTE_GITSKINS_CONTRIBUTION_CITY_URL" alt="Contribution City" width="100%" />
 </p>
 
 <p align="center">
-  <sub>Based in Ghaziabad, India · Studying at KIET Deemed to be University</sub>
+  <sub>Every building is a day, taller means more contributions.</sub>
 </p>
 
-<br/>
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="25%">
-      <h3>C++ / C</h3>
-      <sub>Core Stack</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>AWS CLF-C02</h3>
-      <sub>Cloud Certified</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>A2Z DSA</h3>
-      <sub>In Progress</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>Fusion 360</h3>
-      <sub>3D CAD</sub>
-    </td>
-  </tr>
-</table>
+## Population
 
 <p align="center">
-  <a href="https://github.com/PlayerOneRazor">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:YOUR_EMAIL">Email</a>
+  <img src="PASTE_GITSKINS_PROFILE_SIGNAL_URL" alt="Profile Signal" width="100%" />
+</p>
+
+## Landmarks
+
+<p align="center">
+  <img src="PASTE_GITSKINS_PROJECTS_LIST_URL" alt="Projects List" width="100%" />
+</p>
+
+## Visit
+
+<p align="center">
+  <a href="https://github.com/PlayerOneRazor">
+    <img src="PASTE_GITSKINS_VISIT_CARD_URL" alt="Visit GitHub @PlayerOneRazor" width="100%" />
+  </a>
 </p>
