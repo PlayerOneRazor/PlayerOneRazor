@@ -1,91 +1,49 @@
-
+<!-- Paste your GitSkins banner image link here -->
 <p align="center">
-  <img src="./assets/hero.gif" alt="Pixel Studio — Animated workspace showing live Bangalore weather, scrolling GitHub commits, and language bookshelf" width="840" />
+  <img src="PASTE_YOUR_GITSKINS_BANNER_URL_HERE" alt="PlayerOneRazor GitSkins Banner" width="100%" />
 </p>
 
-The window shows the weather in Bangalore, Karnataka, India right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
+<br/>
 
-[GitHub](https://github.com/PlayerOneRazor) · 
+<h1 align="center">Anshul Chauhan</h1>
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />f
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-    <img src="./assets/about-dark.svg" alt="About  Gond" width="840" />
-  </picture>
+  <b>B.Tech CSIT Student & Aspiring Open-Source Developer</b>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img src="./assets/stats-dark.svg" alt="GitHub Statistics" width="840" />
-  </picture>
+  AWS Certified Cloud Practitioner · Grinding C++ & DSA · Hardware & 3D CAD
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-divider-light.svg" />
-    <img src="./assets/projects-divider-dark.svg" alt="Projects" width="840" />
-  </picture>
+  <sub>Based in Ghaziabad, India · Studying at KIET Deemed to be University</sub>
 </p>
 
-<p align="left">
-  <a href="https://github.com/-Gond-1387/Abacus">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-abacus-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-abacus-light.svg" />
-      <img src="./assets/repo-abacus-dark.svg" alt="Abacus" width="412" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/-Gond-1387/SafarSetu">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-safarsetu-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-safarsetu-light.svg" />
-      <img src="./assets/repo-safarsetu-dark.svg" alt="SafarSetu" width="412" />
-    </picture>
-  </a>
-  <br />
-  <a href="https://github.com/-Gond-1387/TBO_Multi_Supplier_Optimization">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-tbo-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-tbo-light.svg" />
-      <img src="./assets/repo-tbo-dark.svg" alt="TBO_Multi_Supplier_Optimization" width="412" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/-Gond-1387/Leetcode-Solutions">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-leetcode-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-leetcode-light.svg" />
-      <img src="./assets/repo-leetcode-dark.svg" alt="Leetcode-Solutions" width="412" />
-    </picture>
-  </a>
-  <br />
-  <a href="https://github.com/-Gond-1387/DSV_LAB_EXP">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-dsv-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-dsv-light.svg" />
-      <img src="./assets/repo-dsv-dark.svg" alt="DSV_LAB_EXP" width="412" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/-Gond-1387/-Gond-1387">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-profile-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-profile-light.svg" />
-      <img src="./assets/repo-profile-dark.svg" alt="-Gond-1387" width="412" />
-    </picture>
-  </a>
-</p>
+<br/>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="25%">
+      <h3>C++ / C</h3>
+      <sub>Core Stack</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>AWS CLF-C02</h3>
+      <sub>Cloud Certified</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>A2Z DSA</h3>
+      <sub>In Progress</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>Fusion 360</h3>
+      <sub>3D CAD</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-    <img src="./assets/activity-dark.svg" alt="GitHub Activity" width="840" />
-  </picture>
+  <a href="https://github.com/PlayerOneRazor">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:YOUR_EMAIL">Email</a>
 </p>
-
-Pixel Studio · made with [GitSkins](https://gitskins.com)
