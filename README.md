@@ -5,13 +5,12 @@
 
 The window shows the weather in Bangalore, Karnataka, India right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
 
-[GitHub](https://github.com/Abhishek-Gond-1387) · [X](https://x.com/abhishek_k12374)
-
+[GitHub](https://github.com/PlayerOneRazor) · 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />f
     <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-    <img src="./assets/about-dark.svg" alt="About Abhishek Gond" width="840" />
+    <img src="./assets/about-dark.svg" alt="About  Gond" width="840" />
   </picture>
 </p>
 
@@ -32,7 +31,7 @@ The window shows the weather in Bangalore, Karnataka, India right now. The monit
 </p>
 
 <p align="left">
-  <a href="https://github.com/Abhishek-Gond-1387/Abacus">
+  <a href="https://github.com/-Gond-1387/Abacus">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-abacus-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/repo-abacus-light.svg" />
@@ -40,7 +39,7 @@ The window shows the weather in Bangalore, Karnataka, India right now. The monit
     </picture>
   </a>
   &nbsp;
-  <a href="https://github.com/Abhishek-Gond-1387/SafarSetu">
+  <a href="https://github.com/-Gond-1387/SafarSetu">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-safarsetu-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/repo-safarsetu-light.svg" />
@@ -48,7 +47,7 @@ The window shows the weather in Bangalore, Karnataka, India right now. The monit
     </picture>
   </a>
   <br />
-  <a href="https://github.com/Abhishek-Gond-1387/TBO_Multi_Supplier_Optimization">
+  <a href="https://github.com/-Gond-1387/TBO_Multi_Supplier_Optimization">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-tbo-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/repo-tbo-light.svg" />
@@ -56,7 +55,7 @@ The window shows the weather in Bangalore, Karnataka, India right now. The monit
     </picture>
   </a>
   &nbsp;
-  <a href="https://github.com/Abhishek-Gond-1387/Leetcode-Solutions">
+  <a href="https://github.com/-Gond-1387/Leetcode-Solutions">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-leetcode-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/repo-leetcode-light.svg" />
@@ -64,7 +63,7 @@ The window shows the weather in Bangalore, Karnataka, India right now. The monit
     </picture>
   </a>
   <br />
-  <a href="https://github.com/Abhishek-Gond-1387/DSV_LAB_EXP">
+  <a href="https://github.com/-Gond-1387/DSV_LAB_EXP">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-dsv-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/repo-dsv-light.svg" />
@@ -72,11 +71,11 @@ The window shows the weather in Bangalore, Karnataka, India right now. The monit
     </picture>
   </a>
   &nbsp;
-  <a href="https://github.com/Abhishek-Gond-1387/Abhishek-Gond-1387">
+  <a href="https://github.com/-Gond-1387/-Gond-1387">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-profile-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/repo-profile-light.svg" />
-      <img src="./assets/repo-profile-dark.svg" alt="Abhishek-Gond-1387" width="412" />
+      <img src="./assets/repo-profile-dark.svg" alt="-Gond-1387" width="412" />
     </picture>
   </a>
 </p>
